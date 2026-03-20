@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 - scott chacon and ben straub. pro git. apress.
 - Ryan hodson. Ry
+=======
+Chacon S. And Straub, B. Pro git. Apress.
+>>>>>>> bibliografia
